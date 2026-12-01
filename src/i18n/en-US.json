@@ -1,0 +1,18 @@
+{
+  "meta.title": "Descriptions",
+  "meta.description": "Display read-only label-value pairs with columns, borders, horizontal or vertical layout, and column spans.",
+  "props.title": "Title.",
+  "props.column": "Column count.",
+  "props.bordered": "Whether to show borders.",
+  "props.size": "Size.",
+  "props.layout": "Label and value layout.",
+  "props.colon": "Whether to show a colon after the label.",
+  "props.label": "Label text.",
+  "props.span": "Number of columns to span.",
+  "slots.default": "Description item list.",
+  "slots.title": "Custom title.",
+  "slots.extra": "Extra content next to the title.",
+  "slots.label": "Custom label.",
+  "examples.BasicDemo": "Basic usage",
+  "examples.FeaturesDemo": "Borders, spans, and sizes"
+}

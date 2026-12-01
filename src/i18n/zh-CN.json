@@ -1,0 +1,5 @@
+{
+  "meta.title": "描述列表",
+  "meta.description": "以标签-值的形式展示多项只读信息，支持列数、边框、横向/纵向排列与跨列。",
+  "examples.FeaturesDemo": "边框、跨列与尺寸"
+}
