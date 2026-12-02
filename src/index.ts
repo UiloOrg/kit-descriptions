@@ -1,3 +1,5 @@
+import './components-default';
+
 export { default as UDescriptions, DESCRIPTIONS_KEY } from './UDescriptions.vue';
 export { default as UDescriptionsItem } from './UDescriptionsItem.vue';
 export type {

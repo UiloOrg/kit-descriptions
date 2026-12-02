@@ -71,23 +71,28 @@ export const DESCRIPTIONS_KEY: InjectionKey<DescriptionsContext> = Symbol.for('u
 </script>
 
 <script setup lang="ts">
-import { useComponentSize } from '@uilo/kit-config';
+import { useComponentSize, useComponentProps } from '@uilo/kit-config';
 import { computed, provide, type ComputedRef, type InjectionKey } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   title: '',
   column: 3,
   bordered: false,
   layout: 'horizontal',
   colon: true,
 });
-const size = useComponentSize(props, ['sm', 'md', 'lg'] as const);
+const props = useComponentProps('UDescriptions', rawProps);
+const resolvedSize = useComponentSize(props, ['sm', 'md', 'lg'] as const, 'UDescriptions');
 defineSlots<Slots>();
 
-const layout = computed(() => props.layout);
-const colon = computed(() => props.colon);
-const bordered = computed(() => props.bordered);
-provide(DESCRIPTIONS_KEY, { layout, colon, bordered });
+const resolvedLayout = computed(() => props.layout);
+const resolvedColon = computed(() => props.colon);
+const resolvedBordered = computed(() => props.bordered);
+provide(DESCRIPTIONS_KEY, {
+  layout: resolvedLayout,
+  colon: resolvedColon,
+  bordered: resolvedBordered,
+});
 
 const listStyle = computed(() => ({
   '--u-descriptions-columns': String(Math.max(1, props.column)),
@@ -97,7 +102,7 @@ const listStyle = computed(() => ({
 <template>
   <div
     class="u-descriptions"
-    :class="[`u-descriptions--${size}`, `u-descriptions--${layout}`, { 'is-bordered': bordered }]"
+    :class="[`u-descriptions--${resolvedSize}`, `u-descriptions--${resolvedLayout}`, { 'is-bordered': resolvedBordered }]"
   >
     <div v-if="title || $slots.title || $slots.extra" class="u-descriptions__header">
       <div class="u-descriptions__title">

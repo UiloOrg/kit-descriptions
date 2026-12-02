@@ -26,11 +26,13 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 import { computed, inject } from 'vue';
 
 import { DESCRIPTIONS_KEY } from './UDescriptions.vue';
 
-const props = withDefaults(defineProps<Props>(), { span: 1 });
+const rawProps = withDefaults(defineProps<Props>(), { span: 1 });
+const props = useComponentProps('UDescriptionsItem', rawProps);
 defineSlots<Slots>();
 
 const context = inject(DESCRIPTIONS_KEY, null);
