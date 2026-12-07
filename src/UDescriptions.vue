@@ -158,7 +158,7 @@ const listStyle = computed(() => ({
 .u-descriptions.is-bordered .u-descriptions__list {
   gap: 0;
   overflow: hidden;
-  border: 1px solid var(--uilo-color-border-default);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
   border-radius: var(--uilo-radius-lg);
 }
 

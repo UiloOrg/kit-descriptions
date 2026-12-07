@@ -59,7 +59,7 @@ const itemStyle = computed(() => ({ gridColumn: `span ${Math.max(1, props.span)}
 <style scoped>
 .u-descriptions__item {
   display: grid;
-  grid-template-columns: minmax(72px, max-content) minmax(0, 1fr);
+  grid-template-columns: minmax(var(--uilo-size-72), max-content) minmax(0, 1fr);
   gap: var(--uilo-space-2);
   align-items: baseline;
   min-width: 0;
@@ -73,8 +73,8 @@ const itemStyle = computed(() => ({ gridColumn: `span ${Math.max(1, props.span)}
 .u-descriptions__item.is-bordered {
   gap: var(--uilo-space-1);
   padding: var(--uilo-space-2) var(--uilo-space-3);
-  border-right: 1px solid var(--uilo-color-border-subtle);
-  border-bottom: 1px solid var(--uilo-color-border-subtle);
+  border-right: var(--uilo-border-width-hairline) solid var(--uilo-color-border-subtle);
+  border-bottom: var(--uilo-border-width-hairline) solid var(--uilo-color-border-subtle);
 }
 
 .u-descriptions__item.is-bordered.is-vertical {
@@ -93,7 +93,7 @@ const itemStyle = computed(() => ({ gridColumn: `span ${Math.max(1, props.span)}
 }
 
 .u-descriptions__colon {
-  margin-inline-start: 1px;
+  margin-inline-start: var(--uilo-pixel-offset);
 }
 
 .u-descriptions__value {
