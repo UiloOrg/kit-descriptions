@@ -26,7 +26,7 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
-import { useComponentProps } from '@uilo/kit-config';
+import { useComponentProps, useInputMode } from '@uilo/kit-config';
 import { computed, inject } from 'vue';
 
 import { DESCRIPTIONS_KEY } from './UDescriptions.vue';
@@ -39,7 +39,10 @@ const context = inject(DESCRIPTIONS_KEY, null);
 const layout = computed(() => context?.layout.value ?? 'horizontal');
 const colon = computed(() => context?.colon.value ?? true);
 const bordered = computed(() => context?.bordered.value ?? false);
-const itemStyle = computed(() => ({ gridColumn: `span ${Math.max(1, props.span)}` }));
+const inputMode = useInputMode();
+const itemStyle = computed(() => ({
+  gridColumn: `span ${inputMode.value.compactTouch ? 1 : Math.max(1, props.span)}`,
+}));
 </script>
 
 <template>
@@ -107,5 +110,11 @@ const itemStyle = computed(() => ({ gridColumn: `span ${Math.max(1, props.span)}
 
 .u-descriptions__item.is-vertical .u-descriptions__value {
   color: var(--uilo-color-text-primary);
+}
+
+@media (width <= 640px) {
+  .u-descriptions.is-bordered .u-descriptions__item {
+    border-right: 0;
+  }
 }
 </style>

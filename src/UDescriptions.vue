@@ -76,6 +76,7 @@ import { computed, provide, type ComputedRef, type InjectionKey } from 'vue';
 
 const rawProps = withDefaults(defineProps<Props>(), {
   title: '',
+  size: 'md',
   column: 3,
   bordered: false,
   layout: 'horizontal',
@@ -102,7 +103,11 @@ const listStyle = computed(() => ({
 <template>
   <div
     class="u-descriptions"
-    :class="[`u-descriptions--${resolvedSize}`, `u-descriptions--${resolvedLayout}`, { 'is-bordered': resolvedBordered }]"
+    :class="[
+      `u-descriptions--${resolvedSize}`,
+      `u-descriptions--${resolvedLayout}`,
+      { 'is-bordered': resolvedBordered },
+    ]"
   >
     <div v-if="title || $slots.title || $slots.extra" class="u-descriptions__header">
       <div class="u-descriptions__title">
@@ -118,6 +123,8 @@ const listStyle = computed(() => ({
 
 <style scoped>
 .u-descriptions {
+  container-type: inline-size;
+  container-name: u-descriptions;
   font-family: var(--uilo-font-sans);
 }
 
@@ -163,6 +170,12 @@ const listStyle = computed(() => ({
 }
 
 @media (width <= 640px) {
+  .u-descriptions__list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@container u-descriptions (width <= 640px) {
   .u-descriptions__list {
     grid-template-columns: minmax(0, 1fr);
   }

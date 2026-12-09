@@ -5,7 +5,6 @@ import type {
 } from './UDescriptionsItem.vue';
 import type { UiloComponentDefault } from '@uilo/kit-config';
 
-
 declare module '@uilo/kit-config' {
   interface UiloComponentDefaults {
     UDescriptions?: UiloComponentDefault<UDescriptionsProps, object, UDescriptionsSlots>;
