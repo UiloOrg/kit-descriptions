@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-descriptions/blob/main/R
 
 Display read-only label-value pairs with columns, borders, horizontal or vertical layout, and column spans.
 
-- Category：Data Display
-- Since：0.2.0
-- Repository：[UiloOrg/kit-descriptions](https://github.com/UiloOrg/kit-descriptions)
-- Documentation：[uilo.dev/components/descriptions](https://uilo.dev/components/descriptions)
+- Category: Data Display
+- Since: 0.2.0
+- Repository: [UiloOrg/kit-descriptions](https://github.com/UiloOrg/kit-descriptions)
+- Documentation: [uiloorg.github.io/kit/components/descriptions](https://uiloorg.github.io/kit/components/descriptions)
 
 ## Install
 
