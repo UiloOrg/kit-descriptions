@@ -2,8 +2,7 @@ import { mount } from '@vue/test-utils';
 import { describe, expect, it } from 'vitest';
 import { h } from 'vue';
 
-import UDescriptions from '../src/UDescriptions.vue';
-import UDescriptionsItem from '../src/UDescriptionsItem.vue';
+import { UDescriptions, UDescriptionsItem } from '../src';
 
 const mountDescriptions = (props: Record<string, unknown> = {}) =>
   mount(UDescriptions, {
