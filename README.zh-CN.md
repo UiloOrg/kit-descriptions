@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-descriptions/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 以标签-值的形式展示多项只读信息，支持列数、边框、横向/纵向排列与跨列。
 
 - 分类：数据

@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-descriptions/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
-
 Display read-only label-value pairs with columns, borders, horizontal or vertical layout, and column spans.
 
 - Category: Data
