@@ -12,7 +12,6 @@
 以标签-值的形式展示多项只读信息，支持列数、边框、横向/纵向排列与跨列。
 
 - 分类：数据
-- 起始版本：0.2.0
 - 仓库：[UiloOrg/kit-descriptions](https://github.com/UiloOrg/kit-descriptions)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/descriptions](https://uiloorg.github.io/kit/zh-CN/components/descriptions)
 
