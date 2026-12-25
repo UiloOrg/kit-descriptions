@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-descriptions",
   "version": "1.0.0",
-  "description": "Uilo 描述列表组件",
+  "description": "Descriptions list component for Uilo",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
